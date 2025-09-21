@@ -38,4 +38,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 ## MongoDB Atlas connection string
 
 
-mongodb+srv://robertomartina_db_user:Alpi0203!@playid-0.cyluaif.mongodb.net/
+mongodb+srv://name_db_user:password@playid-0.cyluaif.mongodb.net/
